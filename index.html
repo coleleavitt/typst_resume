@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Resume</title>
+    <script src="https://unpkg.com/htmx.org@1.9.6"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --text-color: #333;
+            --background-color: #ffffff;
+            --section-bg-color: #f8f9fa;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.4;
+            color: var(--text-color);
+            background-color: var(--background-color);
+            margin: 0;
+            padding: 0;
+            font-size: 10pt;
+        }
+        .container {
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 0.5in;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        h1 {
+            color: var(--primary-color);
+            font-size: 18pt;
+            margin: 0;
+            font-weight: 700;
+        }
+        .contact-info {
+            font-size: 9pt;
+            margin-top: 5px;
+        }
+        section {
+            margin-bottom: 12px;
+        }
+        h2 {
+            color: var(--primary-color);
+            font-size: 12pt;
+            border-bottom: 1px solid var(--secondary-color);
+            padding-bottom: 2px;
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+        .entry {
+            margin-bottom: 8px;
+        }
+        .entry h3 {
+            font-size: 11pt;
+            margin: 0;
+            font-weight: 700;
+        }
+        .entry-details {
+            font-style: italic;
+            font-size: 9pt;
+            margin: 1px 0;
+        }
+        ul {
+            padding-left: 20px;
+            margin: 3px 0;
+        }
+        li {
+            margin-bottom: 2px;
+        }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+        .skill-item {
+            background-color: var(--section-bg-color);
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-size: 9pt;
+        }
+        .two-column {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+        }
+        .column {
+            flex: 1;
+        }
+        @media print {
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+            .container {
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Cole Leavitt</h1>
+        <div class="contact-info">
+            <p>admin@cole.armenia.su | (520) 870-0922 | Tucson, AZ</p>
+            <p>linkedin.com/in/coleleavitt | github.com/ExploitDemon | angelinaandcole.ru</p>
+        </div>
+    </header>
+
+    <section id="summary">
+        <p>Driven software engineer with a strong background in machine learning and data analysis. Seeking to leverage my technical skills and innovative problem-solving abilities to contribute to cutting-edge projects in AI and software development.</p>
+    </section>
+
+    <div class="two-column">
+        <div class="column">
+            <section id="education">
+                <h2>Education</h2>
+                <div class="entry">
+                    <h3>Master of Science in Computer Science</h3>
+                    <p class="entry-details">University Name | GPA: 3.9/4.0</p>
+                    <p>Expected Graduation: Month Year</p>
+                </div>
+                <div class="entry">
+                    <h3>Bachelor of Science in Computer Engineering</h3>
+                    <p class="entry-details">Previous University Name | GPA: 3.8/4.0</p>
+                    <p>Graduated: Month Year</p>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2>Skills</h2>
+                <div class="skills-list">
+                    <span class="skill-item">Python</span>
+                    <span class="skill-item">Java</span>
+                    <span class="skill-item">C++</span>
+                    <span class="skill-item">JavaScript</span>
+                    <span class="skill-item">SQL</span>
+                    <span class="skill-item">Machine Learning</span>
+                    <span class="skill-item">Data Analysis</span>
+                    <span class="skill-item">Git</span>
+                    <span class="skill-item">Docker</span>
+                </div>
+            </section>
+
+            <section id="projects">
+                <h2>Projects</h2>
+                <div class="entry">
+                    <h3>Autonomous Drone Navigation System</h3>
+                    <p class="entry-details">Personal Project | github.com/yourusername/project</p>
+                    <ul>
+                        <li>Developed computer vision-based navigation using Python and OpenCV</li>
+                        <li>Achieved 98% accuracy in obstacle detection and avoidance</li>
+                    </ul>
+                </div>
+                <div class="entry">
+                    <h3>Natural Language Processing Chatbot</h3>
+                    <p class="entry-details">Course Project | University Name</p>
+                    <ul>
+                        <li>Built chatbot using NLTK and TensorFlow with 85% response relevance</li>
+                        <li>Implemented sentiment analysis, improving user satisfaction by 30%</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <div class="column">
+            <section id="experience">
+                <h2>Experience</h2>
+                <div class="entry">
+                    <h3>Software Engineering Intern</h3>
+                    <p class="entry-details">Company Name | City, State | Month Year - Month Year</p>
+                    <ul>
+                        <li>Developed ML algorithm improving recommendation accuracy by 25%</li>
+                        <li>Optimized database queries, reducing response time by 40%</li>
+                        <li>Created automated testing scripts, reducing QA time by 30%</li>
+                    </ul>
+                </div>
+                <div class="entry">
+                    <h3>Research Assistant</h3>
+                    <p class="entry-details">University Lab | City, State | Month Year - Present</p>
+                    <ul>
+                        <li>Implemented deep learning architecture with 95% accuracy</li>
+                        <li>Published and presented findings at ICML 20XX</li>
+                        <li>Mentored 3 undergraduate students in ML techniques</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="awards">
+                <h2>Awards and Honors</h2>
+                <ul>
+                    <li>Dean's List (All Semesters)</li>
+                    <li>Best Paper Award, ICML 20XX</li>
+                    <li>1st Place, University Hackathon 20XX</li>
+                </ul>
+            </section>
+
+            <section id="publications" hx-get="/publications" hx-trigger="revealed">
+                <h2>Publications</h2>
+                <!-- Content will be loaded via HTMX when the section is revealed -->
+            </section>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Simulated HTMX endpoint for publications
+    htmx.onLoad(function() {
+        document.body.addEventListener('htmx:afterSettle', function(event) {
+            if (event.detail.elt.id === 'publications') {
+                event.detail.elt.innerHTML = `
+                    <ul>
+                        <li>"Novel Approach to Image Classification Using Deep Learning", ICML 20XX</li>
+                        <li>"Optimizing Query Performance in Large-Scale Databases", ACM SIGMOD 20XX</li>
+                    </ul>
+                `;
+            }
+        });
+    });
+</script>
+</body>
+</html>
