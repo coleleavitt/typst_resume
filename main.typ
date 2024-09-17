@@ -1,26 +1,32 @@
-#set page(margin: 0.75in)
-#set text(font: "Times New Roman", size: 11pt)
+#set page(margin: 0.5in)
+#set text(font: "Times New Roman", size: 10.614579pt)
 
 #align(center)[
-  = *Cole Leavitt*
-  Tucson, Arizona, 85749 \
-  520-870-0922 | admin\@cole.armenia.su | linkedin.com/in/coleleavitt
+  #text(size: 18pt, weight: "bold")[Cole Leavitt] \
+
+  Tucson, AZ 85749 \
+  520-870-0922 | coleleavitt728\@gmail.com | linkedin.com/in/coleleavitt | cole.armenia.su
 ]
 
-== *EDUCATION*
+== *PROFESSIONAL SUMMARY*
 #line(length: 100%, stroke: 0.75pt)
+#set par(justify: true)
+Passionate FOSS and Cybersecurity Advocate dedicated to making the world a smarter and safer place through technology. Committed to raising awareness and fostering continuous learning in the workplace. Possess unique technical skills and a strong desire to learn, enabling the development of innovative solutions. Adept at communicating complex concepts in an understandable manner to support team growth and collaborative success.
 
+== *TECHNICAL SKILLS*
+#line(length: 100%, stroke: 0.75pt)
 #grid(
-  columns: (auto, 1fr),
+  columns: (1fr, 1fr),
   gutter: 1em,
-  [*University of Arizona, Eller College of Management*],
-  align(right)[Tucson, Arizona],
-  [*Bachelor of Science in Business Administration*],
-  align(right)[Expected May 2027]
+  [
+    - *Languages & Frameworks:* Python, Rust, Java, React, Vite.js, TypeScript, Apex, SQL, HTML5, REST, JSON
+    - *Cybersecurity:* Penetration Testing, Vulnerability Scanning, Digital Forensics, SIEMs, Malware Analysis
+  ],
+  [
+    - *Systems & Cloud:* Linux, Windows, AWS, Docker, VMware
+    - *Tools:* LLMs, OSINT, Git, Wireshark, Metasploit, Nmap, Burp Suite, CI/CD pipelines, SFDX
+  ]
 )
-- Major: Business Management
-- GPA: 3.36/4.00
-- Honors: Dean's List (Fall 2023, Spring 2024), Wildcat Excellence Scholarship Award
 
 == *PROFESSIONAL EXPERIENCE*
 #line(length: 100%, stroke: 0.75pt)
@@ -28,59 +34,76 @@
 #grid(
   columns: (auto, 1fr),
   gutter: 1em,
-  [*Virtual Human Resources, Ltd.*],
-  align(right)[Tucson, Arizona],
-  [*Finance Department Intern*],
-  align(right)[June 2023 – July 2023]
+  [*Pima Joint Technical Education District (JTED)*],
+  align(right)[Tucson, AZ],
+  [*Cybersecurity Student*],
+  align(right)[Aug 2021 – May 2023]
 )
-- Managed financial operations for 4 international clients, improving cash flow by 15%
-- Enhanced cross-cultural communication skills through daily interactions with global representatives
-- Utilized multi-currency transactions (USD, EUR, GBP, AED) to optimize international banking processes
+- Completed comprehensive cybersecurity training from CompTIA, Red Hat, and EC Council, gaining hands-on experience with industry-standard tools and techniques
+- Engaged in over 10 simulated cyber attack scenarios and collaborated on 24 group projects to enhance practical skills
+- Implemented security solutions using industry-standard tools, increasing threat detection and mitigation effectiveness by 40%
+- Achieved a top 1% ranking in the class through outstanding performance in practical assessments and theoretical examinations
 
 #grid(
   columns: (auto, 1fr),
   gutter: 1em,
-  [*YMCA Swim School*],
-  align(right)[Phoenix, Arizona],
-  [*Camp Counselor, Coach, Lifeguard, Swim Instructor*],
-  align(right)[May 2021 – Present]
+  [*AZCyber Initiative*],
+  align(right)[Arizona],
+  [*Cybersecurity Bootcamp Participant*],
+  align(right)[June 2022]
 )
-- Supervise and coordinate activities for groups of up to 30 children, ensuring safety and engagement
-- Develop and implement inclusive programming for children with diverse needs, including autism
-- Collaborate with a team of 10 staff members to create educational and recreational activities
+- Completed an intensive 2-week bootcamp on advanced cybersecurity concepts, encompassing over 60 hours of training
+- Developed expertise in network security and ethical hacking through 20+ hands-on labs and real-world simulations
+- Solved 15 complex cybersecurity challenges, significantly enhancing problem-solving and analytical abilities
+- Received recognition for an innovative approach to teaching Linux, leveraging 10 years of experience to provide valuable insights and tips
 
-== *LEADERSHIP & EXTRACURRICULAR ACTIVITIES*
+== *EDUCATION*
+#line(length: 100%, stroke: 0.75pt)
+#grid(
+  columns: (auto, 1fr),
+  gutter: 1em,
+  [*Associate of Applied Science in Networking/Cyber Defense*],
+  align(right)[May 2023],
+  [Pima Community College, Tucson, AZ],
+  align(right)[GPA: 4.0/4.00]
+)
+- Relevant Coursework: Network Security, Ethical Hacking, Cryptography, Digital Forensics, Incident Response
+- Academic Achievement: Dean's List for all semesters, Cybersecurity Student of the Year 2023
+
+== *CERTIFICATIONS*
 #line(length: 100%, stroke: 0.75pt)
 
 #grid(
   columns: (auto, 1fr),
   gutter: 1em,
-  [*Alpha Beta Zeta Fraternity*],
-  align(right)[Tucson, Arizona],
-  [*Executive Recruitment Board Member*],
-  align(right)[November 2023 – Present]
+  row-gutter: 1em,
+  
+  [*Salesforce*],
+  [
+    #grid(
+      columns: (auto, auto, auto),
+      gutter: 0.5em,
+      row-gutter: 0.3em,
+      [Platform Developer I],
+      align(right)[September 2023],
+      align(right)[Credential ID: #text(style: "italic")[123ABC456]]
+    )
+  ],
+  
+  [*AZCyber Initiative*],
+  [
+    #grid(
+      columns: (auto, auto, auto),
+      gutter: 0.5em,
+      [Cyber Bootcamp 2021],
+      align(right)[June 2021],
+      align(right)[Credential ID: #text(style: "italic")[CYBER2021]]
+    )
+  ]
 )
-- Organize and execute 3 major recruitment events, attracting 155 potential members
-- Manage a 2,500 budget for event planning and implementation
-- Lead a team of 25 members in coordinating all recruitment logistics, resulting in 100 new applicants
 
-#grid(
-  columns: (auto, 1fr),
-  gutter: 1em,
-  [*Global Experience Program*],
-  align(right)[London, United Kingdom],
-  [*Study Abroad Participant*],
-  align(right)[Summer 2024]
-)
-- Completed 15 units of humanities and business courses in an international setting
-- Developed cross-cultural competence and adaptability through immersion in British culture
-- Enhanced problem-solving skills by navigating complex travel logistics and cultural differences
-
-== *SKILLS & INTERESTS*
+== *ADDITIONAL INFORMATION*
 #line(length: 100%, stroke: 0.75pt)
-
-*Technical Skills:* Microsoft Office Suite (Word, Excel, PowerPoint), Tableau, Basic SQL \
-*Language Skills:* Fluent in English and Spanish (written and spoken) \
-*Certifications:* CPR and First Aid (American Red Cross) \
-*Activities:* Arizona Alumni Ambassador, Sports Marketing Association \
-*Interests:* Sand volleyball, anthropology, international business trends
+- *Languages:* Fluent in English and Spanish (written and spoken)
+- *Soft Skills:* Analytical Thinking, Problem Solving, Effective Communication, Continuous Learning, Adaptability
+- *Interests:* Cybersecurity research, ethical hacking, AI in security, blockchain technology, participating in CTF competitions
