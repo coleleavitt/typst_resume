@@ -1,0 +1,166 @@
+Based on the job descriptions for help desk roles at Fort Huachuca and Ben's recommendations, I've revised your resume to better align with these positions. Here's an updated version that emphasizes your customer service experience and IT-related skills:
+
+#set page(margin: 0.5in)
+#set text(font: "Times New Roman", size: 8.6823289pt)
+
+#align(center)[
+  #text(size: 18pt, weight: "bold")[Cole Leavitt] \
+
+ Tucson, AZ 85749 \
+ (520) 870-0922 | coleleavitt@protonmail.com | linkedin.com/in/coleleavitt | cole.armenia.su
+]
+
+== *PROFESSIONAL SUMMARY*
+#line(length: 100%, stroke: 0.75pt)
+#set par(justify: true)
+Dedicated and customer-focused IT professional with CompTIA Linux+ certification and hands-on experience in troubleshooting, system administration, and customer service. Seeking an entry-level Help Desk position to leverage strong problem-solving skills and technical knowledge in supporting end-users and IT infrastructure. Committed to continuous learning and professional growth in the IT field.
+
+== *WORK EXPERIENCE*
+#line(length: 100%, stroke: 0.75pt)
+#grid(
+  columns: (auto, 1fr),
+  gutter: 1em,
+ [*Ace Hardware*],
+  align(right)[May 2024 - June 2024]
+)
+*Customer Service Associate / IT Support*, Tucson, AZ
+- Managed 150-200 daily customer interactions, resolving 95% of inquiries without escalation, demonstrating strong communication and problem-solving skills
+- Troubleshot and maintained point-of-sale (PoS) systems, reducing downtime by 30% through proactive maintenance and quick issue resolution
+- Identified and reported 4 critical security vulnerabilities in PoS systems, showcasing attention to detail and system security awareness
+- Implemented IT solutions, including Task Manager debugging and system reboots, resolving 98% of technical issues on first attempt
+- Trained 5 team members on PoS application usage and basic IT troubleshooting, improving overall team efficiency by 25%
+- Assisted in loss prevention efforts, helping reduce shrinkage by 15% through vigilant monitoring and reporting
+- Supported inventory management processes, enhancing stock accuracy and availability for customers
+
+#grid(
+  columns: (auto, 1fr),
+  gutter: 1em,
+ [*Mount Lemmon Cookie Cabin*],
+  align(right)[March 2024 - April 2024]
+)
+*Team Member / Operations Support*, Mount Lemmon, AZ
+- Supported daily operations serving 300+ customers, contributing to approximately $4,000 in daily sales among 3-5 staff
+- Managed multiple tasks simultaneously, increasing personal productivity by 35% within the first month
+- Handled physically demanding tasks while maintaining 100% safety record, demonstrating reliability and attention to workplace safety
+- Implemented and enforced cleanliness protocols, resulting in perfect health inspection scores
+- Optimized food preparation and service processes, reducing average order fulfillment time by 20%
+- Collaborated effectively in a team of 3-5 members, adapting to varying workloads and peak hours
+- Assisted in training one new team member, accelerating their onboarding process by 2 weeks
+
+== *PROJECTS*
+#line(length: 100%, stroke: 0.75pt)
+#grid(
+  columns: (auto, 1fr),
+  gutter: 1em,
+ [*Enterprise-Grade Home Lab*],
+  align(right)[2023 - Present]
+)
+- Designed and implemented a home lab environment using 3 HP DL380P G8 servers, showcasing proficiency in enterprise hardware and converged infrastructure
+- Deployed VMware ESXi and vSphere for centralized management, demonstrating skills in enterprise virtualization solutions
+- Implemented PXE boot, Cloud-init, and an HTTP server for automated OS deployment, enhancing efficiency in system provisioning
+- Configured VLANs and implemented network segmentation (VMKernel NICs) to optimize traffic flow and security
+- Set up centralized logging using ELK stack (Elasticsearch, Logstash, Kibana) for efficient log management and analysis
+- Implemented automated backups using Veeam, ensuring data integrity and disaster recovery readiness
+- Deployed and managed RHEL, CentOS, and Ubuntu servers, showcasing proficiency in various Linux distributions
+- Developed PowerShell and Bash scripts for automated system administration tasks and reporting
+- Implemented and managed a GitLab Enterprise instance using Docker, demonstrating skills in containerization and CI/CD pipelines
+
+#grid(
+  columns: (auto, auto, 1fr),
+  gutter: 1em,
+ [*VM Evasion Techniques Project*],
+ [#text(gray,size: 0.8em)[#link("https://github.com/coleleavitt/Virt-Manager_XMLs")[github.com/coleleavitt/Virt-Manager_XMLs]]],
+  align(right)[2021 - Present]
+)
+- Developed custom libvirt XML configurations for QEMU/KVM, focusing on VM evasion techniques
+- Implemented IOMMU for direct device assignment, improving VM performance and isolation of NVIDIA GPUs at kernel load (RTX 2070, RTX A4500)
+- Utilized Looking Glass for low-latency remote desktop access to VMs, alongside NGINX as a reverse proxy
+- Experimented with various CPU and memory configurations to optimize VM performance while maintaining evasion capabilities
+- Documented findings and best practices for VM evasion in a comprehensive project report in MD
+- Integrated MacOS virtual machines (Hackintosh) to test cross-platform compatibility and develop with Swift
+- Applied Linux and Microsoft Windows server administration skills in a virtualized environment
+
+== *EDUCATION*
+#line(length: 100%, stroke: 0.75pt)
+#grid(
+  columns: (auto, 1fr),
+  gutter: 1em,
+ [*Associate of Applied Science in Networking/Cyber Defense*],
+  align(right)[May 2023],
+ [Pima Community College, Tucson, AZ],
+  align(right)[GPA: 4.0/4.00]
+)
+- Relevant Coursework: Network Security, Ethical Hacking, Cryptography, Digital Forensics, Incident Response, Network Infrastructure, Cloud Networking
+- Academic Achievement: Dean's List for all semesters, Cybersecurity Student of the Year 2023
+
+== *CERTIFICATIONS*
+#line(length: 100%, stroke: 0.75pt)
+#grid(
+  columns: (auto, 1fr),
+  gutter: 1em,
+  row-gutter: 1em,
+ [*CompTIA*],
+ [
+    #grid(
+      columns: (auto, auto, auto),
+      gutter: 0.5em,
+      row-gutter: 0.3em,
+ [Linux+],
+      align(right)[October 2024],
+      align(right)[Credential ID: #text(style: "italic")[YZLPYS8TNMRQ1JWE]]
+ )
+ ],
+ [*Salesforce*],
+ [
+    #grid(
+      columns: (auto, auto, auto),
+      gutter: 0.5em,
+      row-gutter: 0.3em,
+ [Platform Developer I],
+      align(right)[September 2024],
+      align(right)[Credential ID: #text(style: "italic")[4847792]]
+ )
+ ],
+ [*AZCyber Initiative*],
+ [
+    #grid(
+      columns: (auto, auto, auto),
+      gutter: 0.5em,
+ [Cyber Bootcamp 2021],
+      align(right)[June 2021],
+      align(right)[Credential ID: #text(style: "italic")[CYBER2021]]
+ )
+ ]
+)
+
+== *TECHNICAL SKILLS*
+#line(length: 100%, stroke: 0.75pt)
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 1em,
+ [
+ - *Operating Systems:* Linux (RHEL, CentOS, Ubuntu, Arch, Gentoo), Windows Server, macOS
+ - *Virtualization:* VMware ESXi, vSphere, QEMU/KVM, Libvirt
+ - *Cloud Platforms:* AWS, Azure
+ - *Networking:* LAN/WAN, TCP/IP, Firewalls, VPNs
+ - *Security:* Network Security, Vulnerability Scanning, Incident Analysis
+ - *Scripting:* Bash, PowerShell, Python
+ ],
+ [
+ - *Help Desk Tools:* Remote Desktop, Ticketing Systems
+ - *Troubleshooting:* Hardware, Software, Network Issues
+ - *Customer Service:* Problem Resolution, Clear Communication
+ - *IT Service Management:* ITIL Fundamentals
+ - *Documentation:* Technical Writing, Process Documentation
+ - *Time Management:* Multi-tasking, Prioritization
+ ]
+)
+
+== *ADDITIONAL INFORMATION*
+#line(length: 100%, stroke: 0.75pt)
+- *Languages:* Fluent in English, Elementary in Russian, Basic in Spanish and French
+- *Soft Skills:* Strong Communication, Teamwork, Adaptability, Continuous Learning, Problem-Solving, Attention to Detail
+- *Interests:* Cybersecurity Research, Ethical Hacking, AI in Security, Blockchain Technology
+- *Availability:* Willing to work flexible hours, including nights and weekends
+
+This revised resume emphasizes your customer service experience, troubleshooting skills, and willingness to work flexible hours, which are all important for help desk positions. It also highlights your technical skills and projects that are relevant to IT support roles. The format allows for more detailed information as suggested by Ben, potentially extending beyond one page to provide a comprehensive view of your qualifications.
